@@ -1,6 +1,6 @@
 {
   "schema": "nova.xx.unified.takeover.proof.v1",
-  "verifiedAt": "2026-12-16T23:09:25.181Z",
+  "verifiedAt": "2026-12-17T03:23:12.731Z",
   "independentExecutor": "GitHub-hosted Nova Runtime",
   "success": true,
   "handoff": {
@@ -207,7 +207,7 @@
         "validation": {
           "ok": true,
           "errors": [],
-          "checkedAt": "2026-12-16T23:09:25.134Z"
+          "checkedAt": "2026-12-17T03:23:12.692Z"
         },
         "rule": "Nova operates the replicated company through the existing Boss/Governor control plane; no competing controller is created."
       },
@@ -369,7 +369,7 @@
         "validation": {
           "ok": true,
           "errors": [],
-          "checkedAt": "2026-12-16T23:09:25.137Z"
+          "checkedAt": "2026-12-17T03:23:12.693Z"
         },
         "rule": "Nova operates the replicated crypto project through the existing runtime/governance controls; no competing controller is created."
       }
@@ -378,17 +378,17 @@
       "registry": {
         "ok": true,
         "errors": [],
-        "checkedAt": "2026-12-16T23:09:25.133Z"
+        "checkedAt": "2026-12-17T03:23:12.691Z"
       },
       "company": {
         "ok": true,
         "errors": [],
-        "checkedAt": "2026-12-16T23:09:25.134Z"
+        "checkedAt": "2026-12-17T03:23:12.692Z"
       },
       "crypto": {
         "ok": true,
         "errors": [],
-        "checkedAt": "2026-12-16T23:09:25.137Z"
+        "checkedAt": "2026-12-17T03:23:12.693Z"
       }
     },
     "rule": "Nova is the operating owner of every registered XX target; external authority and irreversible actions remain governed by their real authorization boundaries."
