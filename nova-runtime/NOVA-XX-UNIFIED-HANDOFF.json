@@ -202,7 +202,7 @@
       "validation": {
         "ok": true,
         "errors": [],
-        "checkedAt": "2026-12-19T18:41:08.256Z"
+        "checkedAt": "2026-12-19T22:25:16.058Z"
       },
       "rule": "Nova operates the replicated company through the existing Boss/Governor control plane; no competing controller is created."
     },
@@ -364,7 +364,7 @@
       "validation": {
         "ok": true,
         "errors": [],
-        "checkedAt": "2026-12-19T18:41:08.258Z"
+        "checkedAt": "2026-12-19T22:25:16.060Z"
       },
       "rule": "Nova operates the replicated crypto project through the existing runtime/governance controls; no competing controller is created."
     }
@@ -373,17 +373,17 @@
     "registry": {
       "ok": true,
       "errors": [],
-      "checkedAt": "2026-12-19T18:41:08.255Z"
+      "checkedAt": "2026-12-19T22:25:16.057Z"
     },
     "company": {
       "ok": true,
       "errors": [],
-      "checkedAt": "2026-12-19T18:41:08.256Z"
+      "checkedAt": "2026-12-19T22:25:16.058Z"
     },
     "crypto": {
       "ok": true,
       "errors": [],
-      "checkedAt": "2026-12-19T18:41:08.258Z"
+      "checkedAt": "2026-12-19T22:25:16.060Z"
     }
   },
   "rule": "Nova is the operating owner of every registered XX target; external authority and irreversible actions remain governed by their real authorization boundaries."
